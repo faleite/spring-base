@@ -1,0 +1,60 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+### List all
+GET http://localhost:8080/api/schedule
+
+### Create
+POST http://localhost:8080/api/schedule
+Content-Type: application/json
+
+{
+  "title": "Nova tarefa",
+  "description": "Testar requisicao com o banco de dados",
+  "startDate": "2026-01-06T20:00:00",
+  "endDate": "2026-01-06T21:00:00",
+  "username": "faaraujo"
+}
+
+### Create
+POST http://localhost:8080/api/schedule
+Content-Type: application/json
+
+{
+  "title": "Test2",
+  "description": "trying",
+  "startDate": "2025-11-24T20:00:00",
+  "endDate": "2025-11-24T21:00:00",
+  "username": "Fabricio"
+}
+
+### Find By Id
+GET http://localhost:8080/api/schedule/1
+
+### Update
+PUT http://localhost:8080/api/schedule/1
+Content-Type: application/json
+
+{
+  "startDate": "2026-01-07T20:10:00",
+  "endDate": "2026-01-07T22:10:00"
+}
+
+### Update
+PUT http://localhost:8080/api/schedule/1
+Content-Type: application/json
+
+{
+  "title": "Testing",
+  "description": "4ht trying"
+}
+
+###
+POST http://localhost:8080/api/schedule/1/cancel
+
+###
+POST http://localhost:8080/api/schedule/2/completed
+
+### Delete by Id
+DELETE http://localhost:8080/api/schedule/1
